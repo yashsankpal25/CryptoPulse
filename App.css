@@ -1,0 +1,110 @@
+/* App container */
+.app-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+/* Title */
+.app-title {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  animation: fadeSlide 1s ease forwards;
+}
+
+/* Grid layout */
+.coin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Coin card */
+.coin-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.coin-card:hover {
+  transform: scale(1.05);
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.5s forwards;
+}
+
+/* Coin logo */
+.coin-logo {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+/* Coin info */
+.coin-name {
+  margin: 10px 0;
+}
+
+.coin-price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.coin-change {
+  font-weight: bold;
+  transition: all 0.5s;
+}
+
+.coin-change.up {
+  color: #2ecc71;
+  animation: flashUp 0.5s;
+}
+
+.coin-change.down {
+  color: #e74c3c;
+  animation: flashDown 0.5s;
+}
+
+@keyframes flashUp {
+  0% {
+    color: #2ecc71;
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes flashDown {
+  0% {
+    color: #e74c3c;
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.coin-marketcap {
+  font-size: 12px;
+  color: #555;
+  margin-top: 10px;
+}
